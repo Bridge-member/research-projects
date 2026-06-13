@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Projects — Map</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Research Projects | Bridge Lab</h1>
+    </div>
+    <div class="topbar-center">
+      <label class="picker">
+        <span class="picker-label">Select project
+          <svg class="picker-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m12.75 15 3-3m0 0-3-3m3 3h-7.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+          </svg>
+        </span>
+        <select id="projectSelect" title="Choose a project to view"></select>
+      </label>
+    </div>
+    <div class="controls">
+      <span id="status" class="status" style="display:none"></span>
+      <button id="refresh" title="Reload latest data from the sheet">↻ Refresh</button>
+      <a id="sheetLink" href="#" target="_blank" rel="noopener" title="Open the source sheet">Open sheet ↗</a>
+    </div>
+  </header>
+
+  <main id="board" class="board">
+    <div id="overlay" class="overlay">
+      <div class="spinner"></div>
+      <p id="overlayText">Loading research data…</p>
+    </div>
+  </main>
+
+  <div id="zoomControls" class="zoom">
+    <button id="zoomIn" title="Zoom in">+</button>
+    <button id="zoomOut" title="Zoom out">−</button>
+    <button id="fitView" title="Fit all to screen">⤢</button>
+  </div>
+
+  <div id="panHint" class="hint">Drag to pan · Scroll to zoom · ⤢ to fit</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
